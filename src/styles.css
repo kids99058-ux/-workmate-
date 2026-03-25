@@ -1,0 +1,20 @@
+/* You can add global styles to this file, and also import other style files */
+@import url('https://fonts.googleapis.com/icon?family=Material+Icons');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Montserrat", sans-serif;
+  
+  --color-luxury-navy: #0A192F;
+  --color-luxury-charcoal: #121212;
+  --color-luxury-gold: #D4AF37;
+  --color-luxury-brass: #C5A028;
+}
+
+@layer base {
+  body {
+    @apply bg-luxury-charcoal text-white font-sans;
+  }
+}
